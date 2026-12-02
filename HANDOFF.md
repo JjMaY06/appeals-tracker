@@ -3,8 +3,8 @@
 **For:** Elizabeth, Billing Compliance Manager
 **What you're getting:** a web tracker you manage yourself (no Excel editing needed), a design for keeping an Excel workbook in sync with it, and a library of copy-paste prompts for your firm's Claude.
 
-**Try the demo:** https://joshmay-hcs.github.io/appeals-tracker/
-**Code and files:** https://github.com/joshmay-hcs/appeals-tracker
+**Try the demo:** https://jjmay06.github.io/appeals-tracker/
+**Code and files:** https://github.com/JjMaY06/appeals-tracker
 **Everything in the demo is fictional.** Carrier names, people, matters, claims and dollar amounts are made up. The billing *rules* come from the five guideline sets you shared.
 
 ---
@@ -13,7 +13,7 @@
 
 | File | What it is | Use it for |
 |---|---|---|
-| `index.html` | The demo, live at https://joshmay-hcs.github.io/appeals-tracker/ | Trying everything out. Your changes save only in your own browser, so nothing you do affects anyone else. **Reset to demo data** (Guidelines & Admin > Data & Excel) starts over. |
+| `index.html` | The demo, live at https://jjmay06.github.io/appeals-tracker/ | Trying everything out. Your changes save only in your own browser, so nothing you do affects anyone else. **Reset to demo data** (Guidelines & Admin > Data & Excel) starts over. |
 | `appeals-tracker.html` | The same app, built to run inside Claude with a shared database | Going live in your firm's Claude (Section 8): everyone with access sees the same data, and the Claude buttons work. |
 | `tools/sync_workbook.py` | The script Claude uses to rebuild the Excel workbook from the tracker's data | Nothing for you to run. Claude uses it when you ask for a sync (Claude-hosted version). |
 | `HANDOFF.md` | This guide | How it works, how to manage it, the prompts, and how to move it into your firm's Claude. |

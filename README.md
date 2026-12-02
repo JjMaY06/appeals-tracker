@@ -2,7 +2,7 @@
 
 A demo tracker for an insurance-defense billing team. It logs carrier bill-review cuts, sorts them into preventable and non-preventable, drafts appeals that cite the carrier's own billing guidelines, and tracks results.
 
-**[Open the live demo →](https://joshmay-hcs.github.io/appeals-tracker/)**
+**[Open the live demo →](https://jjmay06.github.io/appeals-tracker/)**
 
 **All data in this demo is fictional.** Carriers, people, matters, claims and amounts are made up. Changes you make save only in your own browser. To start over, go to Guidelines & Admin → Data & Excel → Reset to demo data.
 
